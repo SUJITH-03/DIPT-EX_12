@@ -161,21 +161,27 @@ plt.show()
 
 
 ## Output
-I)ROI Segmentation in an Image using Bitwise AND
+## I)ROI Segmentation in an Image using Bitwise AND
 
 <img width="377" height="434" alt="download" src="https://github.com/user-attachments/assets/e531c60c-bc59-466a-ac0d-515e1a89cf4f" />
 <br>
+<br>
 <img width="377" height="434" alt="download" src="https://github.com/user-attachments/assets/decd31ab-aac2-4798-b238-bfa9571fcd1e" />
 
-II)Handwriting Detection in an Image
+## II)Handwriting Detection in an Image
+<br>
 <img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/77a20ca1-3bd7-42b1-9241-ad62847cdc5d" />
 <br>
+<br>
 <img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/3d66d58e-3cc0-4fc3-ab5e-1def62e0955a" />
+<br>
 <br>
 <img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/9df3614d-4ac9-406f-b3ec-98bcda595ae7" />
 
 
-III) Object Detection with Labels in an Image using MobileNet-SSD
+## III) Object Detection with Labels in an Image using MobileNet-SSD
+<br>
+<br>
 <img width="347" height="410" alt="download" src="https://github.com/user-attachments/assets/83d229e2-bb45-4171-beff-d945d97cb0f7" />
 
 ## Result:
